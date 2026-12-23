@@ -1,0 +1,13 @@
+## Interface: 11509, 20506, 16001
+## Title: Damage Assistant
+## Notes: Your damage and your pet's by spell, with each one's share: the last fight and all time.
+## Version: 0.1.0
+## Author: John Dezzer
+## SavedVariablesPerCharacter: DamageAssistantDB
+## IconTexture: Interface\Icons\INV_Sword_04
+## X-Category: Combat
+## X-License: MIT
+
+Errors.lua
+Damage.lua
+Options.lua
